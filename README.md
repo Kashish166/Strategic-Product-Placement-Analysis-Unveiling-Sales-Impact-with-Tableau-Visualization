@@ -162,7 +162,9 @@ This project demonstrates how **data visualization and web integration** can be 
 
 Kashish Tyagi
 
-
-GitHub:
-https://github.com/ADITYAKIRAN890
+## TEAM Mates
+Kashish Tyagi
+Kashish Tyagi
+Kaushal Shishodia
+Kartik Chaddha
 
