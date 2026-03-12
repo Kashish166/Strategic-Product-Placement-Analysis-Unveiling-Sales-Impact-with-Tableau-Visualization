@@ -70,20 +70,6 @@ These visualizations were combined into a **Tableau Dashboard** and further expl
 
 ---
 
-## Dashboard Preview
-
-![Dashboard Preview](screenshots/dashboard.png)
-
----
-
-## Tableau Public Link
-
-You can view the interactive Tableau dashboard and story here:
-
-https://public.tableau.com/views/StrategicProductPlacementAnalysis_17729092472330/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-
----
-
 ## Flask Web Application
 
 To make the analysis accessible through a web interface, the Tableau dashboard and story were embedded into a **Flask application**.
@@ -174,12 +160,9 @@ This project demonstrates how **data visualization and web integration** can be 
 
 ## Author
 
-Aditya Kiran Shukla
+Kashish Tyagi
 
-Yukta Arora
 
 GitHub:
 https://github.com/ADITYAKIRAN890
 
-GitHub:
-https://github.com/arora-yukta
